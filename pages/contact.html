@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amarante&family=Exo:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Contact Us</title>
+</head>
+<body>
+    <header id="header">
+        <nav class="navbar">
+            <div class="button button-1">
+                <a href="../index.html">Home</a>
+            </div>
+            <div class="button button-2">
+                <a href="./info.html">Info</a>
+            </div>
+            <div class="button button-3">
+                <a href="./contact.html">Contact Us</a>
+            </div>
+            <div class="button button-4">
+                <a href="#footer">Bottom of page</a>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h1 class="h1__title">Contact Us</h1>
+        <div class="container subscribe">
+            <div class="container-2">
+                <form action="" class="form">
+                    <label 
+                        for="name" 
+                        class="form__label"></label>
+                        Name:
+                    </label>
+                    <input 
+                        id="name" 
+                        type="name" 
+                        name="name" 
+                        class="form__input"
+                        placeholder="Enter Name">
+                    <label 
+                        for="email" 
+                        class="form__label">
+                        Email:
+                    </label>
+                    <input 
+                        id="email" 
+                        type="email" 
+                        name="email" 
+                        class="form__input"
+                        placeholder="example@test.ca">
+                    <label 
+                        for="level"
+                        class="form__label">
+                        Experience
+                    </label>
+                    <select 
+                        id="level"
+                        name="level"
+                        class="form__input">
+                            <option 
+                                value="" 
+                                disabled 
+                                selected>
+                                Select Experience Level
+                            </option>
+                            <option 
+                                value="beginner">
+                                Beginner
+                            </option>
+                            <option 
+                                value="intermediate">
+                                Intermediate
+                            </option>
+                            <option 
+                                value="expert">
+                                Expert
+                            </option>
+                    </select>
+                    <label 
+                        for="message"
+                        class="form__label">
+                        Message:
+                    </label>
+                    <textarea
+                        id="message" 
+                        type="text" 
+                        name="message"
+                        class="form__input form__input--textarea"
+                        cols="70"
+                        rows="5"
+                        placeholder="I'd like to contact you about..."
+                    ></textarea>
+                    <div  class="radio">
+                        <p>I'm interested in:</p>
+                        <input 
+                            type="radio" 
+                            id="tips" 
+                            name="interested-in" 
+                            value="tips"
+                            class="form__input">
+                        <label 
+                            for="tips"
+                            >
+                            Game Tips
+                        </label>
+                        <input 
+                            type="radio" 
+                            id="facts" 
+                            name="interested-in" 
+                            value="facts"
+                            class="form__label">
+                        <label 
+                            for="facts"
+                            >
+                            Fun Facts
+                        </label>
+                        <input 
+                            type="radio" 
+                            id="lore" 
+                            name="interested-in" 
+                            value="lore"
+                            class="form__label">
+                        <label 
+                            for="lore"
+                            >
+                            Lore
+                        </label>
+                    </div>
+                    <div class="radio">
+                        <input
+                            type="checkbox"
+                            class="form__input--agree"
+                            id="newsletter-agree"
+                            name="newsletter-agree">
+                        <label
+                            for="newsletter-agree"
+                            class="form__label">
+                            I would like to sign up for the Newsletter
+                            </a>
+                        </label>
+                    </div>
+                    <div class="radio">
+                        <input
+                            type="checkbox"
+                            class="form__input--agree"
+                            id="terms-agree"
+                            name="terms-agree">
+                        <label
+                            for="terms-agree"
+                            class="form__label">
+                            I agree to the
+                            <a href="https://www.google.ca"
+                                target="_blank">
+                            terms of service
+                            </a>
+                        </label>
+                    </div>
+                    <button
+                        type="submit">
+                        Send
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer id="footer">
+        <div class="button button-4 button-footer">
+            <a href="#header">Back to Top</a>
+        </div>
+        <p>Images and information from <a href="https://animalcrossing.fandom.com/" target="_blank">fandom.com</a> + <a href="https://nookipedia.com/" target="_blank">nookipedia.com</a></p>
+    </footer>
+</body>
+</html>
